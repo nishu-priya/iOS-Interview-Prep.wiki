@@ -1,3 +1,7 @@
+# Resources
+1. https://docs.swift.org/swift-book/documentation/the-swift-programming-language - Theory
+2. https://developer.apple.com/tutorials/develop-in-swift/welcome-to-develop-in-swift-tutorials - Practice along
+
 ## What is Optional in Swift?
 Optional is a generic type which represents either a value or the absence of a value.
 
@@ -16,3 +20,8 @@ Well I have worked with languages like Objective C, Typescript in my professiona
 2. Java and Objective C are very verbose
 3. I do find a lot of similarities in TypeScript and Swift in the way they are both being written. Some things which makes Swift better is that enums, protocols and generics and value types are very powerful in Swift, which are not as vast in TypeScript.
 Also, Swift has lesser chances of producing unexpected error as it provides more type safety than typescript. Also Swift has lesser changes of producing race condition issues as compared to Typescript. Typescript is very much prone to race conditions especially when working with bridges.   
+
+## What is a tuple?
+A tuple an advanced type which is used to group multiple values together. 
+
+https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics#Tuples
