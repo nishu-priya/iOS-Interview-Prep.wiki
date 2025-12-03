@@ -8,5 +8,11 @@ The above declaration can also be represented using **?** operator as below:
 
      var foo: Int?
 
+## What do you like about Swift?
 
+Well I have worked with languages like Objective C, Typescript in my professional career and not to mention C, C++ and Java during college time. If I have to draw comparisons between these:
 
+1. C, C++ are very low level language
+2. Java and Objective C are very verbose
+3. I do find a lot of similarities in TypeScript and Swift in the way they are both being written. Some things which makes Swift better is that enums, protocols and generics and value types are very powerful in Swift, which are not as vast in TypeScript.
+Also, Swift has lesser chances of producing unexpected error as it provides more type safety than typescript. Also Swift has lesser changes of producing race condition issues as compared to Typescript. Typescript is very much prone to race conditions especially when working with bridges.   
