@@ -25,3 +25,49 @@ Also, Swift has lesser chances of producing unexpected error as it provides more
 A tuple an advanced type which is used to group multiple values together. 
 
 https://docs.swift.org/swift-book/documentation/the-swift-programming-language/thebasics#Tuples
+
+## What is Generics? Write an example code.
+Generics are a way to write code which will work for multiple types.
+
+Generic Functions Example:
+
+
+     func swapTwoValues<T>(_ a: inout T, _ b: inout T) {
+         let temporaryA = a
+         a = b
+         b = temporaryA
+     }
+
+
+Generic Type Example:
+
+    struct Stack<T> {
+        private var elements: [T] = []
+        mutating func push(_ element: T) {
+            elements.append(element)
+        }
+        mutating func pop() -> T? {
+            return elements.popLast()
+        }
+    }
+
+Generic Protocol Example:
+
+     protocol Animal {
+      associatedtype Food
+      var legs: Int { get }
+      var sound: String { get }
+      func eat(_ food: Food)
+     }
+     enum BirdFood {
+        case seeds
+        case insects
+     }
+     struct Peacock: Animal {
+         func eat(_ food: BirdFood) {
+            print("I am eating food \(food)")
+         }
+         typealias Food = BirdFood
+         var legs: Int
+         var sound: String
+      }
