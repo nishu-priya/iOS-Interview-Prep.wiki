@@ -71,3 +71,8 @@ Generic Protocol Example:
          var legs: Int
          var sound: String
       }
+
+## What is **some** keyword in Swift?
+The some keyword is used to declare opaque types. The main use-case of using some keyword is when we want to hide the actual concrete return type of a method from the caller, mainly useful when writing a module/library and just method signature is exposed and implementation details are hidden. In the method signature, we can hide the actual return type as well using the opaque type.
+More details here - https://docs.swift.org/swift-book/documentation/the-swift-programming-language/opaquetypes#Boxed-Protocol-Types
+
