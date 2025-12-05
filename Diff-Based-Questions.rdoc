@@ -3,12 +3,13 @@
 
 🔵 1. self (lowercase)
 
-struct User { 
+ struct User { 
    var name: String
    func printName() {
       print(self.name)   // self = this instance
    }
-}
+ }
+
 ✔ Summary:
 (1) Points to the current instance.
 (2) Same as this in other languages.
