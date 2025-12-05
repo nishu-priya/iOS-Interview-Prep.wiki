@@ -1,0 +1,30 @@
+=== What is the difference between `self` and `Self` in Swift?
+`self` refers to an instance of any class, structure, enumerates or protocol whereas the `Self` refers to the type itself.
+
+🔵 1. self (lowercase)
+
+struct User { 
+   var name: String
+   func printName() {
+      print(self.name)   // self = this instance
+   }
+}
+✔ Summary:
+(1) Points to the current instance.
+(2) Same as this in other languages.
+(3) Used for accessing properties, methods.
+
+🔵 2. Self (uppercase)
+Refers to the dynamic type of the instance or conforming type.
+It is a type placeholder, not a value.
+Swift binds Self to:
+the concrete type that conforms to a protocol
+the concrete type of a class/struct/enum inside its own definition
+
+   class Animal {
+       func clone() -> Self {   // Self = the subclass type at runtime
+           return Self.init()
+       }
+       required init() { }
+   }
+
