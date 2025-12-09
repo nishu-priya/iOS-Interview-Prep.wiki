@@ -104,3 +104,14 @@ When we use the keyword strong before a variable, it mean it will increase the m
 Weak variable does not increase the memory count and is marked as optional
 Unowned variable is also like weak in the sense that it does not increase the memory count but it is not marked as optional. Means variables marked unowned will always hold a value. 
     
+## What are implicitly unwrapped optionals? Tell me a use-case of it.
+Implicitly unwrapped optionals are optionals which are marked with **!** rather than **?**. They can be accessed directly without using **?** operator when being used.
+One special use case is when two classes have inter dependency on each other's properties such that both properties can't be nil once initialisation is complete. In this scenario, it’s useful to combine an unowned property on one class with an implicitly unwrapped optional property on the other class.
+
+ 
+<img width="706" height="442" alt="Screenshot 2025-12-09 at 6 38 14 PM" src="https://github.com/user-attachments/assets/8c5f1682-d20a-4893-abd6-19db47933022" />
+
+To set up the interdependency between the two classes, the initializer for City takes a Country instance, and stores this instance in its country property.
+The initializer for City is called from within the initializer for Country. However, the initializer for Country can’t pass self to the City initializer until a new Country instance is fully initialized.
+
+To cope with this requirement, you declare the capitalCity property of Country as an implicitly unwrapped optional property, indicated by the exclamation point at the end of its type annotation (City!). This means that the capitalCity property has a default value of nil, like any other optional, but can be accessed without the need to unwrap its value.
