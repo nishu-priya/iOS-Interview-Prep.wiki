@@ -76,3 +76,26 @@ Generic Protocol Example:
 The some keyword is used to declare opaque types. The main use-case of using some keyword is when we want to hide the actual concrete return type of a method from the caller, mainly useful when writing a module/library and just method signature is exposed and implementation details are hidden. In the method signature, we can hide the actual return type as well using the opaque type.
 More details here - https://docs.swift.org/swift-book/documentation/the-swift-programming-language/opaquetypes#Boxed-Protocol-Types
 
+## What is a closure? What are the types of closures and how do you use each?
+
+A closure is a block of code like functions which can be passed around and used in our code. Global and nested functions are a special kind of closures. Closures can take the following forms:
+
+1. Global functions - are closures that have a name and don’t capture any values.
+2. Nested functions - are closures that have a name and can capture values from their enclosing function.
+3. Closure Expressions - unnamed closures written in a lightweight syntax that can capture values from their surrounding context.
+
+Functions and closures are of reference type
+
+## What are escaping closures and autoclosures?
+
+1. Escaping closures are the closures passed to an argument of a function when that argument is marked with keyword @escaping. Escaping closures mean that the closure can get executed even after the function returns. This scenario is particularly useful in network calls where completionHandlers can get executed when the response comes.
+
+<img width="679" height="202" alt="Screenshot 2025-12-09 at 11 22 09 AM" src="https://github.com/user-attachments/assets/80e4902f-76ce-436d-9a50-64a4021a3f37" />
+
+
+2. Autoclosures are the closures passed to an argument of a function when that argument is marked with keyword @autoclosure. Autoclosures mean that when we pass the closure argument in the function, then we can omit the curly braces. For example: 
+
+<img width="821" height="122" alt="Screenshot 2025-12-09 at 11 26 32 AM" src="https://github.com/user-attachments/assets/cbb9cf3e-b7fb-4210-b0de-5faaa7c0034a" />
+
+
+    
