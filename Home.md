@@ -98,4 +98,9 @@ Functions and closures are of reference type
 <img width="821" height="122" alt="Screenshot 2025-12-09 at 11 26 32 AM" src="https://github.com/user-attachments/assets/cbb9cf3e-b7fb-4210-b0de-5faaa7c0034a" />
 
 
+
+## What is the difference between weak, strong and unowned? What is weak and unowned self?
+When we use the keyword strong before a variable, it mean it will increase the memory count of that variable and hold a strong reference to it. 
+Weak variable does not increase the memory count and is marked as optional
+Unowned variable is also like weak in the sense that it does not increase the memory count but it is not marked as optional. Means variables marked unowned will always hold a value. 
     
