@@ -29,3 +29,4 @@ the concrete type of a class/struct/enum inside its own definition
        required init() { }
    }
 
+=== What is the difference between class and struct?
