@@ -103,6 +103,8 @@ Functions and closures are of reference type
 When we use the keyword strong before a variable, it mean it will increase the memory count of that variable and hold a strong reference to it. 
 Weak variable does not increase the memory count and is marked as optional
 Unowned variable is also like weak in the sense that it does not increase the memory count but it is not marked as optional. Means variables marked unowned will always hold a value. 
+
+weak and unowned self are used to break strong reference cycle between a class and a closure. We can provide weak or unowned self in the capture list of closure, to avoid cycle.
     
 ## What are implicitly unwrapped optionals? Tell me a use-case of it.
 Implicitly unwrapped optionals are optionals which are marked with **!** rather than **?**. They can be accessed directly without using **?** operator when being used.
