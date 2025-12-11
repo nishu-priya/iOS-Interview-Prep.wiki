@@ -30,3 +30,15 @@ the concrete type of a class/struct/enum inside its own definition
    }
 
 === What is the difference between class and struct?
+Struct:
+1. Most of the cases, it is stored as stack on RAM hence faster
+2. It is value type meaning when assigned to another variable or constant, a copy is created.
+3. Can't use inheritance. Methods are statically dispatched.
+4. Gets an automatic member wise initializer(no need to write one if all properties have an initial value)
+5. Does have a deinitiliser. 
+Class:
+1. Stored in heap, hence slower
+2. It is reference type meaning when assigned to another variable or constant, a reference to the same instance is passed.
+3. Inheritance supported, methods are dynamically dispatched.
+4. Need to explicitly write initialiser if needed.
+5. Have a deinit method
