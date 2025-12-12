@@ -1,4 +1,7 @@
 = Explain SOLID principles.
+
+https://www.kodeco.com/21503974-solid-principles-for-ios-apps 
+
 S - Single Responsibility Principle
 
 O - Open Closed Principle
