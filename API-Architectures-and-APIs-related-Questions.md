@@ -38,3 +38,28 @@ The Transition: TLS 1.0, released in 1999 as an upgrade to SSL 3.0, corrected se
 **Alert Messages**: TLS provides more comprehensive, encrypted alert messages when errors occur, enhancing security compared to SSL's limited, unencrypted messages. 
 
 In summary, you are likely using TLS, even if it is still called "SSL." Modern security standards require the use of TLS 1.2 or 1.3.
+
+# What are the types of API architectures and where are they used? Give me real use case of those architectures
+
+### 1.Modern Architectures (The "Big Three")
+
+**REST:** The standard for the web. It uses HTTP methods ($GET$, $POST$, etc.) and is stateless. It’s simple and ubiquitous but can lead to "over-fetching" (getting more data than you need).Best for: Public APIs and standard mobile-to-server CRUD.
+
+**GraphQL:** A query language that lets the client request exactly the fields it needs in one trip. It relies on a typed Schema and often uses Code Generation to ensure type safety on the client side.Best for: Complex apps with nested data or limited bandwidth.
+
+**gRPC:** Google’s high-performance framework. It requires HTTP/2 and uses Protocol Buffers (Binary) instead of JSON, making it incredibly fast and efficient.Best for: Internal microservices and high-scale backend communication.
+
+2. ### Real-Time & Event-Driven Patterns
+
+**WebSockets:** Provides a bi-directional, persistent connection. Once the "handshake" is done, the server and client can talk to each other instantly without HTTP overhead.Best for: Chat apps, multiplayer gaming, and collaborative tools.
+
+**SSE (Server-Sent Events):** A uni-directional stream where the server pushes updates to the client over a single HTTP connection. It’s simpler than WebSockets and has built-in automatic reconnection.Best for: Stock tickers, news feeds, and AI text streaming.
+
+**Webhooks:** An event-driven "push" mechanism. Instead of the client polling for data, the server sends an HTTP $POST$ to a specific URL when an event occurs.Best for: Payment confirmations and automation (e.g., GitHub triggers).
+
+### 3. The "Elder Statesman": SOAP
+**SOAP:** A strict, XML-based protocol. It is highly secure (WS-Security) and supports ACID transactions, making it extremely reliable for critical data. It uses a WSDL file as a formal contract between the client and server.
+
+Best for: Banking, legacy enterprise systems, and telecommunications.
+
+For more info -> https://gemini.google.com/share/91cffb13e22a
