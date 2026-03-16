@@ -40,6 +40,7 @@ In the UPI project, there were 3 juniors also working with me. After doing the i
 In my last project which was Flipkart UPI I did the below things which I am sure helped company achieve its goals.
 1. Created a abstraction layer for the library so that if tomorrow NPCI asks to replace it with a new library, minimal code changes would be needed. This will reduce the time-to-market in future if the library changes.
 2. After the initial integration of the library, I had delegated most of the tasks to the team members so that I could focus on the testing and security and project management and pitching in where ever team gets stuck. This allowed me to closely monitor how the security related circulars were being followed so as to mitigate the security risk in production. This also helped me to resolve the blockers which the team was facing. This helped build a robust feature minimising production bugs. 
+3. While designing solution keeping the scale of the system in mind
 
 
       
