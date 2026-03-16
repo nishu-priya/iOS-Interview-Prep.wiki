@@ -26,7 +26,7 @@ The project was about keeping items in fridge. The user would tap on the fridge 
 One more challenge for me was that I was doing everying using the sdk of Babylon.js and it was not native platform. But ownership and dedication of team made this possible. When it became live, everything was working very smoothly. The design was also very good.
 
 # Explain how you mentor and coach others to improve team performance
-
+In the UPI project, there were 3 juniors also working with me. After doing the initial integration of library myself, I assigned each of the three people modules in the project and asked them to take care of their respective modules. I also encouraged them to ask questions to NPCI team themselves.
 1. Code reviews, peer programming, giving constructive feedbacks.
 2. Sharing of coding practices, oncall responsibilities.
 3. Allowing them to try themselves at first before giving them straight answers.
