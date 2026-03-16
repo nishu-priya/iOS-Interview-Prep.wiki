@@ -1,0 +1,38 @@
+# Discuss how you learned and mastered multiple domains and technologies.
+Learning has always been my top priority. I have been able to incorporate learning from a variety of ways:
+1. Discussion with peers/juniors/seniors -> Most of the times, in a technical or design discussion with peers, we get to learn things. Or we get to know what we don't know so that we can dive in at later point of time.
+2. Being part of larger group such as design review group where designs/new problem statements get discussed with larger forum. I got to onboard myself to newRelic by attending Design review group itself.
+3. Being active in community discussions. Sometimes, for example when someone asks some question in community. Maybe I know the answer or maybe not. If I know the answer, then I can post my answer in the community. Then someone else also posts some answers which is different from mine. That way I can learn another way to resolve the same problem. If I don't know the answer, then obviously I have a chance of knowing how to solve the problem if someone answers it. 
+4. By taking up a new project. Every project has its own nuances and challenges. By working on them, we learn about things such integrations issues, learning about new framework/library, possibility about learning a new domain. One of the project where I got to learn something totally different is Fit in 3D which is about 3D at next level. It has multiple challenges as well.  
+5. By self learning.
+6. By being an active participant in brown bag sessions.
+7. By going through pre-recorded sessions on team-level or org level.
+
+# Challenges faced in project
+
+**Flipkart UPI -> Adding of entitlement upi-device-validation**
+So in Flipkart we use two kinds of apple developer accounts, one is for enterprise distribution and another for app store distribution. We needed to add this particular entitlement called upi-device-validation.
+This entitlement is needed to use the api setUpiVerificationCodeSentCompletion which configures the instance of MFMessageViewController with non-editable recipients and body field.
+
+The entitlement can be added from the Apple developer account with only the account holder’s account. While I was able successfully add the entitlement for the app-distribution account with the help of the account holder, adding it for the enterprise account became challenging.  As the option to create a request to add this entitlement was not showing even for the account holder. It posed a serious challenge in our testing as we were not able to generate builds from Jenkins as there is a single codebase for both enterprise and standard account and although we were able to push code to github, Jenkins test builds would fail because of missing entitlement. 
+
+So initially, we were giving builds from locals. But the resolution of the entitlement issue was taking a long time to fix as there were multiple dependencies. So I automated the build process so that our testing could be unblocked. By automated I mean I added a pipeline for our builds in Jenkins so that testing can happen on the standard build itself instead of enterprise. That saved a huge amount of time for us while parallely the entitlement issue was being looked into.
+
+**Fit in 3D**
+The project Fit in 3D was about about trying about a very new idea. The idea was to give an idea of storage capacity of a refrigerator or any product which has storage and comes in different sizes.
+
+The project was about keeping items in fridge. The user would tap on the fridge to open the door of the fridge. Then user can choose between prefilling the items in the refrigerator vs choosing a shelf and placing items on the shelf herself. The prefilling of items was done in round robin fashion using random placement for mvp as sequential placement was more challenging. If not prefilling, then user can tap on any shelf to highlight the shelf or bring the shelf to focus. As soon as the shelf was brought in focus, a bottom menu would come up with a list of items to place in that shelf. The items would include common household items that we keep in refrigerator like tomato, mango, beer cans, milk bottle, and other veggies and containers of different sizes. The user was allowed to move the item in the shelf as well. Every part of this project was challenging because it was purely mathematical and calculated steps at every step. And performance was also a key player here. So initially for MVP it was launched in a separate page. For the repeated items I suggested to use clones of items which does not takes extra memory in the project. But using clones has its own challenges, it was not giving correct collision results which is needed for placing the items as it should be placed only at vacent places. And movement of items was also allowed so we needed correct collision results to avoid overlapping of items. I was able to tackle the challenge by using custom 3d cube drawing which would give correct collision results. There were multiple trial and errors in the project and but the way it shaped out really made me happy. I had a wonderful team of backend and one more junior folk who was highly dedicated. I really appreciate how everyone put their effort and made this project possible. It has a lot of engineering challenges. 
+
+One more challenge for me was that I was doing everying using the sdk of Babylon.js and it was not native platform. But ownership and dedication of team made this possible. When it became live, everything was working very smoothly. The design was also very good.
+
+# Explain how you mentor and coach others to improve team performance
+
+1. Code reviews, peer programming, giving constructive feedbacks.
+2. Sharing of coding practices, oncall responsibilities.
+3. Allowing them to try themselves at first before giving them straight answers.
+4. Mentoring is also about sharing design thought process with them.
+5. I feel documentation also plays an important role in coaching members.
+6. Giving them tasks which can challenge them rather than always giving them tasks which does not increase their learning.
+7. If needed, I have also done one-on-one calls with some junior folks who wanted to learn iOS giving them small assignment to try on and having regular checkins.
+8. Promoting a culture of knowledge sharing and demoes and sprint retrospectives in team.
+      
