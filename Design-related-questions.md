@@ -1,4 +1,4 @@
-= Explain SOLID principles.
+# Explain SOLID principles.
 
 https://www.kodeco.com/21503974-solid-principles-for-ios-apps 
 
@@ -32,6 +32,7 @@ When designing a protocol you’ll use in different places in your code, it’s 
 Depend upon abstractions, not concretions.
 Different parts of your code should not depend on concrete classes. They don’t need that knowledge. This encourages the use of protocols instead of using concrete classes to connect parts of your app. 
 
-= Architecture Diagram for VIPER
+# Architecture Diagram for VIPER
 
+<img width="1446" height="452" alt="viperArchitecture" src="https://github.com/user-attachments/assets/40840a8d-3f0f-401b-a0df-14a2dded21fb" />
 
