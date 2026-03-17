@@ -118,3 +118,6 @@ To set up the interdependency between the two classes, the initializer for City 
 The initializer for City is called from within the initializer for Country. However, the initializer for Country can’t pass self to the City initializer until a new Country instance is fully initialized.
 
 To cope with this requirement, you declare the capitalCity property of Country as an implicitly unwrapped optional property, indicated by the exclamation point at the end of its type annotation (City!). This means that the capitalCity property has a default value of nil, like any other optional, but can be accessed without the need to unwrap its value.
+
+# Why is Swift called a type-safe language?
+In Swift, if lets say part of our code requires _string_ then we can pass _int_ value to it. This is known as type-safety.
