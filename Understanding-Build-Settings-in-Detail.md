@@ -1,1 +1,1 @@
-# # What is -Ounchecked compiler flag?
+# What is -Ounchecked compiler flag?
