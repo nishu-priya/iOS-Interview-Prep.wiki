@@ -124,3 +124,6 @@ In Swift, if lets say part of our code requires _string_ then we can pass _int_ 
 
 # What is optional binding?
 <img width="531" height="102" alt="Screenshot 2026-03-17 at 1 16 40 PM" src="https://github.com/user-attachments/assets/b217221d-531b-4b48-9ea3-1fbc6c1478e6" />
+
+# What is difference between assertion and precondition?
+Assertion statements are always checked in debug build whereas preconditions are checked in debug as well as release builds. It means we can write as many assertions in our debug build as possible, it won't affect the production.
