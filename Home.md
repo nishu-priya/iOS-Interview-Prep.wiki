@@ -121,3 +121,6 @@ To cope with this requirement, you declare the capitalCity property of Country a
 
 # Why is Swift called a type-safe language?
 In Swift, if lets say part of our code requires _string_ then we can pass _int_ value to it. This is known as type-safety.
+
+# What is optional binding?
+<img width="531" height="102" alt="Screenshot 2026-03-17 at 1 16 40 PM" src="https://github.com/user-attachments/assets/b217221d-531b-4b48-9ea3-1fbc6c1478e6" />
