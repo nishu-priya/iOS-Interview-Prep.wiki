@@ -31,3 +31,6 @@ When designing a protocol you’ll use in different places in your code, it’s 
 *Dependency-Inversion*
 Depend upon abstractions, not concretions.
 Different parts of your code should not depend on concrete classes. They don’t need that knowledge. This encourages the use of protocols instead of using concrete classes to connect parts of your app. 
+
+= Architecture Diagram for VIPER
+<img width="1446" height="452" alt="viperArchitecture" src="https://github.com/user-attachments/assets/a0da6df1-288a-4e89-95f9-bde79f61bbf7" />
