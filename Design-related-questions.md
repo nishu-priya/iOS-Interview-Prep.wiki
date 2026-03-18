@@ -39,4 +39,5 @@ Different parts of your code should not depend on concrete classes. They don’t
 # Describe app-security measures
 Need to add more points here
 Link 1 - https://www.freecodecamp.org/news/how-to-build-secure-ios-apps-in-swift-common-security-pitfalls-and-how-to-fix-them/
+
 In case the above link is not working, use the drive link - https://drive.google.com/file/d/13NxSjurzGj1azMDJ3_DtvDnnl9_YzkSi/view?usp=drive_link
