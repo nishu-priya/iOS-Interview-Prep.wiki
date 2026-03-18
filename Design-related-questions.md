@@ -36,3 +36,6 @@ Different parts of your code should not depend on concrete classes. They don’t
 
 <img width="1446" height="452" alt="viperArchitecture" src="https://github.com/user-attachments/assets/40840a8d-3f0f-401b-a0df-14a2dded21fb" />
 
+# Describe app-security measures
+Need to add more points here
+Link 1 - https://www.freecodecamp.org/news/how-to-build-secure-ios-apps-in-swift-common-security-pitfalls-and-how-to-fix-them/
