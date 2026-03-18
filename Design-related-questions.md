@@ -44,18 +44,18 @@ In case the above link is not working, use the drive link - https://drive.google
 
 The best security practices in brief are:
 
-Storing sensitive information in keychain and NOT in UserDefaults or Disk.
+* Storing sensitive information in keychain and NOT in UserDefaults or Disk.
 
-Use of HTTPS instead of HTTP for securing data in transit.
+* Use of HTTPS instead of HTTP for securing data in transit.
 
-Use certificate/ssl pinning to prevent man in the middle attack. In this method, client stores a valid server cetrificate or public key hash of that certificate with it. Then when client tries to establish connection with server, the server challenges the client to prove its authenticity. Then client compares the server certificate key hash with its locally stored key hash. If both matches, then client sends the server a valid credential. This is how pinning works. If an attacker tries to infiltrate using a different cert, then the hash won't match and the connection would not be established.
+* Use certificate/ssl pinning to prevent man in the middle attack. In this method, client stores a valid server cetrificate or public key hash of that certificate with it. Then when client tries to establish connection with server, the server challenges the client to prove its authenticity. Then client compares the server certificate key hash with its locally stored key hash. If both matches, then client sends the server a valid credential. This is how pinning works. If an attacker tries to infiltrate using a different cert, then the hash won't match and the connection would not be established.
 
-Relying on server for authentication and authorization rather than client. Using JWT for session management and using refresh tokens to protect against token theft.
+* Relying on server for authentication and authorization rather than client. Using JWT for session management and using refresh tokens to protect against token theft.
 
-Obfuscating client code with tools like SwiftShield.
+* Obfuscating client code with tools like SwiftShield.
 
-Secure logging practices, like don't log sensitive information. 
+* Secure logging practices, like don't log sensitive information. 
 
-Regular security scans in the codebase using tools like MobSF(Mobile Security Framework).
+* Regular security scans in the codebase using tools like MobSF(Mobile Security Framework).
 
-Input data validation at client side as well instead of trusting server completely.
+* Input data validation at client side as well instead of trusting server completely.
