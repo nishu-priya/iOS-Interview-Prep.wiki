@@ -35,6 +35,18 @@ In the UPI project, there were 3 juniors also working with me. After doing the i
 6. Giving them tasks which can challenge them rather than always giving them tasks which does not increase their learning.
 7. If needed, I have also done one-on-one calls with some junior folks who wanted to learn iOS giving them small assignment to try on and having regular checkins.
 8. Promoting a culture of knowledge sharing and demoes and sprint retrospectives in team.
+# Risk assessment and mitigation in upcoming projects.
+Some of the risks can be identified in upcoming projects from our past experiences but that won't cover everything. So to identify risks I generally invite team over a call and we brainstorm for the identifying the risks.
+After the risks are identified, we then discuss what can be done to mitigate them.
+For example: there was a project which I led called 3D in PP. So basically it was showing of 3D of the product in product page itself. 
+From very early on we identified that performance is going to be a risk here as product page itself is very heavy, so things can go wrong and we might face crash or ANRs. And this feature had a lot of sub-features as well. So to mitigate it, we added multiple logs for this. And we also we also introduced feature flags so as it easily control the features within it without deployment. And it did help us as we were faced with ANRs happening for android devices. 
+
+So some possible risks in projects are:
+1. team-member going on long leave/ leaving permanently unexpectedly - mitigation could be better documentation, keeping code in git rather than local, frequent knowledge sharing sessions
+2. security risks - follow security best practices, Conduct regular security audits; use encryption; security audit in CI/CD pipelines.
+3. error scenarios and handling, logging on logging tools.
+4. identifying performance bottlenecks - testing on lower end devices
+
 
 # Demonstrate alignment between your work and broader company goals.
 In my last project which was Flipkart UPI I did the below things which I am sure helped company achieve its goals.
