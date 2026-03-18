@@ -41,3 +41,12 @@ Need to add more points here
 Link 1 - https://www.freecodecamp.org/news/how-to-build-secure-ios-apps-in-swift-common-security-pitfalls-and-how-to-fix-them/
 
 In case the above link is not working, use the drive link - https://drive.google.com/file/d/13NxSjurzGj1azMDJ3_DtvDnnl9_YzkSi/view?usp=drive_link
+
+The best security practices in brief are:
+1. Storing sensitive information in keychain and NOT in UserDefaults or Disk.
+2. Use certificate/ssl pinning to prevent man in the middle attack. In this method, client stores a valid server cetrificate or public key hash of that certificate with it. Then when client tries to establish connection with server, the server challenges the client to prove its authenticity. Then client compares the server certificate key hash with its locally stored key hash. If both matches, then client sends the server a valid credential. This is how pinning works. If an attacker tries to infiltrate using a different cert, then the hash won't match and the connection would not be established.
+3. Relying on server for authentication and authorization rather than client. Using JWT for session management and using refresh tokens to protect against token theft.
+4. Obfuscating client code with tools like SwiftShield.
+5. Secure logging practices, like don't log sensitive information. 
+6. Regular security scans in the codebase using tools like MobSF(Mobile Security Framework).
+7. Input data validation at client side as well instead of trusting server completely.
