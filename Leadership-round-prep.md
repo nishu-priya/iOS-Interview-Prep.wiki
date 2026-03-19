@@ -54,5 +54,14 @@ In my last project which was Flipkart UPI I did the below things which I am sure
 2. After the initial integration of the library, I had delegated most of the tasks to the team members so that I could focus on the testing and security and project management and pitching in where ever team gets stuck. This allowed me to closely monitor how the security related circulars were being followed so as to mitigate the security risk in production. This also helped me to resolve the blockers which the team was facing. This helped build a robust feature minimising production bugs. 
 3. While designing solution keeping the scale of the system in mind
 
+# Discuss how you communicated wider initiatives to leadership teams.
+To discuss the wider initiatves, I can directly discuss initially with my manager and then I would create a ppt showing the why impact and then present it the wider forums like Design Review Group where leaders from multiple teams are present. 
 
-      
+# Show how you influence decision-making at higher levels.
+So in the labs team, there were three squads and I was the squad lead for the new initiates which would get worked upon and launched in near future.
+One of the ways I have been influencing key decision-making is being actively involved in quarterly planning calls. In that call we used to discuss the roadmap for next 2-3 quarters. Only the leads, managers and product teams would be part of that call. The product would mention the priority of each initiate. Then we were given time for tshirt-sizing meaning assigning them how much time that initiative would take based on a ball-park estimate. After that we would meet again and we would derive a number based on tshirt-sizing and priority of the initiative. Then based on how many people were there in the team, we would then select the initiatves that would go live in that quarter. 
+After that I would go ahead and assign a POC for each initiative. Then I would get reviewed it with Manager once. Then the POC would be responsible for creating release plan for that initiative and then dev would start.
+We would have daily checkins(standups) to discuss progress and blockers. 
+In addition to this, I would also be present in a weekly call with our Technical Program Manager(TPM) where we would discuss which initiative is on track and which is in reg flag zone. 
+
+In addition to this, I had also suggested the leadership team to reserve bandwidth for sending important logs to new-relic for existing projects as well which was then approved and we added logs for our existing projects as well. 
