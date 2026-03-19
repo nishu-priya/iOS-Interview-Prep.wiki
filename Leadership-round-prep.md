@@ -10,6 +10,9 @@ Learning has always been my top priority. I have been able to incorporate learni
 
 # Challenges faced in project
 
+Security flows - Abide by NPCI Circulars
+Error Handling using API sandbox environment and close coordination with backend and mobile and QA as well.
+
 **Flipkart UPI -> Adding of entitlement upi-device-validation**
 So in Flipkart we use two kinds of apple developer accounts, one is for enterprise distribution and another for app store distribution. We needed to add this particular entitlement called upi-device-validation.
 This entitlement is needed to use the api setUpiVerificationCodeSentCompletion which configures the instance of MFMessageViewController with non-editable recipients and body field.
