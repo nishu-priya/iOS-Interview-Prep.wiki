@@ -65,3 +65,7 @@ We would have daily checkins(standups) to discuss progress and blockers.
 In addition to this, I would also be present in a weekly call with our Technical Program Manager(TPM) where we would discuss which initiative is on track and which is in reg flag zone. 
 
 In addition to this, I had also suggested the leadership team to reserve bandwidth for sending important logs to new-relic for existing projects as well which was then approved and we added logs for our existing projects as well. 
+
+# Share lessons learnt from project failures/ improvement areas. How to repeat failures.
+Talk about sprint retrospectives and how grooming helps plan better. How we used to have action items to prevent it from happening in future. For example: we can talk about how scope creepe was a major problem in our team and because of which tasks were spilling.
+You can also talk about how you maintain a golden set of rules to record your past mistakes or create an SOP for project. Or we can look at previous RCAs. I can also talk about third party dependency or vendor dependency was a major problem in our team called Flipkart Labs.
