@@ -1,3 +1,41 @@
+# What are important metrics for an app?
+When tracking the health and success of a mobile application, metrics should be divided into three distinct "buckets": Technical Performance, User Engagement, and Business Growth.
+
+For high-scale apps—especially those involving financial transactions or complex data handling—the focus often shifts toward reliability and seamless flows.
+
+**1. Technical Performance (The "Health" Metrics)**
+These metrics ensure the app is stable and responsive. For an engineer, these are the leading indicators of user frustration.
+
+Crash-Free Sessions: The industry gold standard is 99.9%. Anything lower usually triggers an immediate investigation.
+
+App Launch Latency: How long it takes from the "tap" to the first interactive screen. Aim for < 2 seconds.
+
+API Success Rate & Latency: For features like payment processing or UPI integrations, tracking the "Round Trip Time" (RTT) of network calls is critical to prevent timeouts.
+
+Memory Footprint & OOMs: Tracking "Out of Memory" crashes, especially on older devices, ensures the app remains accessible to a wider demographic.
+
+**2. User Experience & Funnel Metrics**
+These measure how effectively users move through specific tasks, such as completing a purchase or downloading a file.
+
+Conversion Rate (CVR): The percentage of users who complete a core action (e.g., successful payment vs. initiated payment).
+
+Funnel Drop-off Rate: Identifying exactly where users leave. For example, if 20% of users drop off at the "authentication" step, that indicates a friction point in the UI or a technical bottleneck.
+
+Feature Adoption: What percentage of your active users are actually using the new "Wallet" or "Downloader" utility?
+
+ANR (App Not Responding): Measures UI thread freezes. High ANR rates directly correlate with poor App Store ratings.
+
+**3. Business & Growth Metrics**
+These are the metrics leadership teams care about most when deciding on budget and resource allocation.
+
+MAU / DAU (Monthly/Daily Active Users): The primary measure of the app's "stickiness."
+
+Average Revenue Per User (ARPU): Critical for retail and fintech apps to measure the economic value of the user base.
+
+Churn Rate: The percentage of users who uninstall or stop using the app over a period.
+
+Load Success Rate: For retail apps, this measures how often the "Shopping Cart" or "Product Details" page loads successfully without a "Retry" prompt.
+
 # Discuss how you learned and mastered multiple domains and technologies.
 Learning has always been my top priority. I have been able to incorporate learning from a variety of ways:
 1. Discussion with peers/juniors/seniors -> Most of the times, in a technical or design discussion with peers, we get to learn things. Or we get to know what we don't know so that we can dive in at later point of time.
