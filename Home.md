@@ -131,3 +131,4 @@ Assertion statements are always checked in debug build whereas preconditions are
 
 # What is a run loop? In what situations the run loop be used? Why does scrolling in a UIScrollView affect the time?
 //TODO:
+# Explain the iOS response chain and what happens during the process? What development scenarios can use the responder chain? Present the specific requirement for necessary for implementation. Eg expanding the button's click area, how to handle click events in irregularly shaped views? What are UITouch and UIGestureRecognizer? What is the relationship between two?
