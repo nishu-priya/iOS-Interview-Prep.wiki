@@ -59,3 +59,5 @@ The best security practices in brief are:
 * Regular security scans in the codebase using tools like MobSF(Mobile Security Framework).
 
 * Input data validation at client side as well instead of trusting server completely.
+# What are common design patters? Explain Adapter, Strategy, Observer, Factory, Bridge, Singleton
+# Explain the difference between architectures MVC, MVVM, VIPER, MVP
