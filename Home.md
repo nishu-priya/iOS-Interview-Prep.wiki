@@ -128,10 +128,3 @@ In Swift, if lets say part of our code requires _string_ then we can pass _int_ 
 
 # What is difference between assertion and precondition?
 Assertion statements are always checked in debug build whereas preconditions are checked in debug as well as release builds. It means we can write as many assertions in our debug build as possible, it won't affect the production.
-
-# What is a run loop? In what situations the run loop be used? Why does scrolling in a UIScrollView affect the time?
-//TODO:
-# Explain the iOS response chain and what happens during the process? What development scenarios can use the responder chain? Present the specific requirement for necessary for implementation. Eg expanding the button's click area, how to handle click events in irregularly shaped views? What are UITouch and UIGestureRecognizer? What is the relationship between two?
-
-# What is a dispatch barrier? What is its use case?
-# NSCache use for implementing image cache.
