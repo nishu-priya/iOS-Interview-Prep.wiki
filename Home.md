@@ -3,6 +3,7 @@
 2. https://developer.apple.com/tutorials/develop-in-swift/welcome-to-develop-in-swift-tutorials - Practice along
 3. https://developer.apple.com/tutorials/app-dev-training/building-a-network-test-client - Practice along for networking
 4. https://medium.com/compass-true-north/a-conceptual-guide-to-auto-layout-e41d7a0c4c2b - Autolayout in UIKit imp resource
+5. https://ragul-lakshmanan.medium.com/async-await-vs-combine-framework-for-api-operations-in-swift-a-comparison-51f255621cd4 - Asynchronous Programming - Combine vs Async Await
 
 ## What is Optional in Swift?
 Optional is a generic type which represents either a value or the absence of a value.
