@@ -124,9 +124,8 @@ Another disagreement happened when we faced an issue on product page for our 3D 
 
 # Share examples of successful team collaboration
 
-Apart from BBD, UPI is itself an example of high collaboration project especially handing all the edge cases and error scenarios requires team to come together and check all the flows. Since UPI was a vast project, we also collaborated strongly to create our test cases as extensive as possible.
+UPI is an example of high collaboration project it is a cost sensitive. Especially handing all the edge cases and error scenarios requires team to come together and check all the flows. Therefore, before starting the project, I setup multiple brainstorming sessions to discuss all the test scenarios with QA and the team. During the development phase, my team was facing a blocker where we were not able to use CI/CD for giving build to QA and we had to give build manually. It was a waste of time for everyone in the team. Therefore, I developed a new pipeline in the CI/CD just for our builds so that the build process could be automated and anyone can give build to QA for testing. And during the launch phase I setup the war rooms to identify and fixing the issues, so that things cans happen fast. 
 
-My team was facing a blocker where we were not able to use CI/CD for giving build to QA and we had to give build manually. It was a waste of time for everyone in the team. Therefore, I developed a new pipeline in the CI/CD just for our builds so that the build process could be automated and anyone can give build to QA for testing.
-
+Maybe include example of BBD 
 App was crashing for a particular product on product page during native AR during BBD - everybody sitting in the office at night time in a meeting room at 12 am - because of faulty model.
 In general also, Big Billion Days is a time during which we would setup war room before start of BBD and test the NFRs. And if an issue is there, we would try the solve the issues during the war-room itself.
