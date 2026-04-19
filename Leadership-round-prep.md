@@ -136,4 +136,11 @@ For example including the whole team pre-planning sessions before the roadmap is
 Also, if its a small project, we can assign ownership to each individual.
 And if the project is large, then we can break down it in multiple features and make then owner of a particular feature end to end. This will help the individual grow and keep them motivated. With ownership comes a great deal of dedication is what I feel.
 
-Then the sprint rituals like spring gromming, sprint planning, daily standups and biweekly demos at the end of sprint also help align the goals.
+Then the sprint rituals like spring grooming, sprint planning, daily standups and biweekly demos at the end of sprint also help align the goals.
+
+# How I ensure technical growth in team members?
+
+1. By providing a safe to fail environment - so that developers can try out new things.
+2. Giving them time to try out things.
+3. Promoting a knowledge sharing culture. 
+4. Design discussion and design reviews.
