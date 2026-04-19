@@ -144,3 +144,12 @@ Then the sprint rituals like spring grooming, sprint planning, daily standups an
 2. Giving them time to try out things.
 3. Promoting a knowledge sharing culture. 
 4. Design discussion and design reviews.
+
+# Tell me about a time you debugged a production issue
+
+So I had worked on a project called Beauty Virtual try On. We were using a native SDK for it called Modiface. And the library included a lot of static assets. After integration of SDK, the app size was increasing by 4 MB, which would not be allowed by the AppsCore team so I suggested the team to use On demand Resources for the static assets in the library. It was a good choice and the product agreed. And the design changed a bit to show loader on a button when the resources were getting downloaded. The feature was developed and released after proper QA. Then one day we got an email of a product issue where the loader was continuously loading on the button and user was stuck. I asked QA to help replicate the issue. While I was also trying parallely. It was not happening for us. Then we went through the screenshot again and noticed that the device is in low power mode. So I tried again by putting the device to low power mode and then I was able to repro the issue.
+
+So apparantly during low power mode, the ODR download was getting started but paused to save energy. Then I reseached a bit about it and came to know that there is a mode that can be set during downlaoding the resource that tells whats the priority of the resource. It was not high by default.
+So I made two changes:
+1. Set this mode to high
+2. Also set a timeout after which we can show user some error.
