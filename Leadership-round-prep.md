@@ -114,3 +114,11 @@ Talk about sprint retrospectives and how grooming helps plan better. How we used
 You can also talk about how you maintain a golden set of rules to record your past mistakes or create an SOP for project. Or we can look at previous RCAs. I can also talk about third party dependency or vendor dependency was a major problem in our team called Flipkart Labs.
 
 # How do you handle conflicts with team?
+Conflicts generally have happened during two scenarios.
+1st being during code reviews and second being during taking technical decisions.
+
+Example of code review:
+When I was working on project FitIn3D, everything was done and during code review, a senior member highlighted something very crucial in the code which needed a lot of refactoring to do. While I completely understood it was an important change, but this project was a quick MVP for some new idea which could either succeed or fail. Therefore my thought was to launch it first and then wait fr the AB result and then before adding new features, we could take up this work. The senior was not agreeing to it. Then I had setup a call to discuss this with her with my manager, and then manager also said the same thing. And that's how it got resolved.
+
+Another disagreement happened when we faced an issue on product page for our 3D viewer. So the issue was for some of the pages, we were facing ANR for some lower end devices having less efficient GPUs. We were already using very light weight 3D models optimised in the best way possible. But rendering does require good enough GPU resource. But since our viewer was part of product page, it was making this worse. The team did some performance checks and found out that product page itself was using much GPU even without 3D. Then two approach was suggested one by me and one by my peer. I suggested that we find the root cause ourselves for high GPU usage and my peer suggested that this issue should be looked into by the product page team. And in this case we then discussed in one-on-one that what we should align with a borrowing one POC from PP team who will work together with one of our team members and that way we would have ownership as well as a POC with PP domain contexts helping us will move things faster and more results driven. 
+
