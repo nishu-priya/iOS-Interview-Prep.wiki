@@ -129,3 +129,11 @@ UPI is an example of high collaboration project it is a cost sensitive. Especial
 Maybe include example of BBD 
 App was crashing for a particular product on product page during native AR during BBD - everybody sitting in the office at night time in a meeting room at 12 am - because of faulty model.
 In general also, Big Billion Days is a time during which we would setup war room before start of BBD and test the NFRs. And if an issue is there, we would try the solve the issues during the war-room itself.
+
+# Methods for aligning engineers with team goals
+The best thing that works when aligning engineer with team goal is making them part of the goal. 
+For example including the whole team pre-planning sessions before the roadmap is locked.
+Also, if its a small project, we can assign ownership to each individual.
+And if the project is large, then we can break down it in multiple features and make then owner of a particular feature end to end. This will help the individual grow and keep them motivated. With ownership comes a great deal of dedication is what I feel.
+
+Then the sprint rituals like spring gromming, sprint planning, daily standups and biweekly demos at the end of sprint also help align the goals.
