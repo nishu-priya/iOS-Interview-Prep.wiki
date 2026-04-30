@@ -5,6 +5,7 @@
 4. https://medium.com/compass-true-north/a-conceptual-guide-to-auto-layout-e41d7a0c4c2b - Autolayout in UIKit imp resource
 5. https://ragul-lakshmanan.medium.com/async-await-vs-combine-framework-for-api-operations-in-swift-a-comparison-51f255621cd4 - Asynchronous Programming - Combine vs Async Await
 6. https://medium.com/@luizfernandosalvaterra/combine-is-not-dead-but-you-probably-dont-need-it-anymore-77876a3b8dae - Combine vs Async Await
+7. https://docs.swift.org/swift-book/documentation/the-swift-programming-language/declarations/#Methods-with-Special-Names - Methods With Special Name. This is the why we can call dismiss() function from Environment in SwiftUI
 
 ## What is Optional in Swift?
 Optional is a generic type which represents either a value or the absence of a value.
