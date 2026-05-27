@@ -153,3 +153,5 @@ So apparantly during low power mode, the ODR download was getting started but pa
 So I made two changes:
 1. Set this mode to high
 2. Also set a timeout after which we can show user some error.
+
+# Give an example of a time when you had to make difficult decision with limited information
